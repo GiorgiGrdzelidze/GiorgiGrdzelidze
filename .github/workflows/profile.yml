@@ -2,7 +2,7 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: '17 3 * * *'   # daily, 07:17 Tbilisi
+    - cron: '17 */3 * * *'   # every 3 hours (04:17, 07:17, 10:17 ... Tbilisi)
   workflow_dispatch:
   push:
     branches: [main]
