@@ -62,8 +62,8 @@ composer require giorgigrdzelidze/laravel-stringer
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,php,vue,ts,react,tailwind,alpinejs,vite,mysql,postgres,redis,docker,nginx,cloudflare,linux,git&perline=8&theme=dark">
-  <img alt="Laravel, PHP, Vue, TypeScript, React, Tailwind CSS, Alpine.js, Vite, MySQL, PostgreSQL, Redis, Docker, Nginx, Cloudflare, Linux, Git" src="https://skillicons.dev/icons?i=laravel,php,vue,ts,react,tailwind,alpinejs,vite,mysql,postgres,redis,docker,nginx,cloudflare,linux,git&perline=8&theme=light" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cphp%2Cvue%2Cts%2Creact%2Ctailwind%2Calpinejs%2Cvite%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cnginx%2Ccloudflare%2Clinux%2Cgit&perline=8&theme=dark">
+  <img alt="Laravel, PHP, Vue, TypeScript, React, Tailwind CSS, Alpine.js, Vite, MySQL, PostgreSQL, Redis, Docker, Nginx, Cloudflare, Linux, Git" src="https://skillicons.dev/icons?i=laravel%2Cphp%2Cvue%2Cts%2Creact%2Ctailwind%2Calpinejs%2Cvite%2Cmysql%2Cpostgres%2Credis%2Cdocker%2Cnginx%2Ccloudflare%2Clinux%2Cgit&perline=8&theme=light" width="420">
 </picture>
 </p>
 
