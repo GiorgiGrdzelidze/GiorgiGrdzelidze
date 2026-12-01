@@ -1,7 +1,10 @@
 <p>
 <a href="https://grdzelo.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/editor-dark.svg">
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/editor-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/editor-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/editor-m-dark.svg">
+    <source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/editor-m-light.svg">
     <img alt="$giorgi = Engineer::make('Giorgi Grdzelidze')->role('Senior Laravel Engineer')->basedIn('Tbilisi, Georgia')->yearsWithLaravel(12)->builds(['APIs', 'backend systems', 'open-source SDKs'])->availableFor('senior contracts', remote: true);" src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/editor-light.svg" width="100%">
   </picture>
 </a>
@@ -76,7 +79,10 @@ Also: Filament, Livewire, Inertia.js, Pest, PHPUnit, PHPStan, GitHub Actions
 <p>
 <a href="https://grdzelo.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/website-dark.svg">
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/website-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/website-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/website-m-dark.svg">
+    <source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/website-m-light.svg">
     <img alt="More on grdzelo.com: client projects and case studies, my products (Pirdapir.ge, Explore Georgia and more), and notes on shipping Laravel." src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/website-light.svg" width="100%">
   </picture>
 </a>
