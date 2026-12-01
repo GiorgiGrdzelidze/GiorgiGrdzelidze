@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="578" viewBox="0 0 720 578" role="img" aria-labelledby="t">
+<title id="t">Giorgi Grdzelidze: Senior Laravel Engineer in Tbilisi, Georgia. 12 years with Laravel. Available for senior contracts.</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:26px}
+.ui{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:22px}
+.ln{opacity:0;animation:in .45s ease-out forwards}
+.cur{animation:blink 1.1s steps(1) 1.4s infinite}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{fill-opacity:0}}
+@media (prefers-reduced-motion: reduce){.ln{animation:none;opacity:1}.cur{animation:none}}
+</style>
+<rect x="1" y="1" width="718" height="576" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/><path d="M1 72V21a20 20 0 0 1 20-20h678a20 20 0 0 1 20 20V72z" fill="#161b22"/><line x1="1" y1="72" x2="719" y2="72" stroke="#30363d" stroke-width="2"/><circle cx="38" cy="36.0" r="10" fill="#ff5f57"/><circle cx="72" cy="36.0" r="10" fill="#febc2e"/><circle cx="106" cy="36.0" r="10" fill="#28c840"/>
+<path d="M150 72V26a10 10 0 0 1 10-10h196a10 10 0 0 1 10 10V72z" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<rect x="151" y="70" width="214" height="4" fill="#0d1117"/>
+<rect x="170" y="35" width="28" height="18" rx="9" fill="#8993be"/>
+<text x="210" y="51" class="ui" fill="#e6edf3">Giorgi.php</text>
+<g class="ln" style="animation-delay:0.15s"><text x="50" y="132" text-anchor="end" fill="#7d8590">1</text><text x="72" y="132" xml:space="preserve"><tspan fill="#ff7b72">&lt;?php</tspan></text></g>
+<g class="ln" style="animation-delay:0.25s"><text x="50" y="176" text-anchor="end" fill="#7d8590">2</text><text x="72" y="176" xml:space="preserve"></text></g>
+<g class="ln" style="animation-delay:0.35s"><text x="50" y="220" text-anchor="end" fill="#7d8590">3</text><text x="72" y="220" xml:space="preserve"><tspan fill="#79c0ff">$giorgi</tspan><tspan fill="#ff7b72"> = </tspan><tspan fill="#ffa657">Engineer</tspan><tspan fill="#ff7b72">::</tspan><tspan fill="#d2a8ff">make</tspan><tspan fill="#e6edf3">(</tspan></text></g>
+<g class="ln" style="animation-delay:0.45s"><text x="50" y="264" text-anchor="end" fill="#7d8590">4</text><text x="72" y="264" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#a5d6ff">'Giorgi Grdzelidze'</tspan></text></g>
+<g class="ln" style="animation-delay:0.55s"><text x="50" y="308" text-anchor="end" fill="#7d8590">5</text><text x="72" y="308" xml:space="preserve"><tspan fill="#e6edf3">)</tspan></text></g>
+<g class="ln" style="animation-delay:0.65s"><text x="50" y="352" text-anchor="end" fill="#7d8590">6</text><text x="72" y="352" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#ff7b72">-&gt;</tspan><tspan fill="#d2a8ff">role</tspan><tspan fill="#e6edf3">(</tspan><tspan fill="#a5d6ff">'Senior Laravel Engineer'</tspan><tspan fill="#e6edf3">)</tspan></text></g>
+<g class="ln" style="animation-delay:0.75s"><text x="50" y="396" text-anchor="end" fill="#7d8590">7</text><text x="72" y="396" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#ff7b72">-&gt;</tspan><tspan fill="#d2a8ff">basedIn</tspan><tspan fill="#e6edf3">(</tspan><tspan fill="#a5d6ff">'Tbilisi, Georgia'</tspan><tspan fill="#e6edf3">)</tspan></text></g>
+<g class="ln" style="animation-delay:0.85s"><text x="50" y="440" text-anchor="end" fill="#7d8590">8</text><text x="72" y="440" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#ff7b72">-&gt;</tspan><tspan fill="#d2a8ff">yearsWithLaravel</tspan><tspan fill="#e6edf3">(</tspan><tspan fill="#79c0ff">12</tspan><tspan fill="#e6edf3">)</tspan></text></g>
+<g class="ln" style="animation-delay:0.95s"><text x="50" y="484" text-anchor="end" fill="#7d8590">9</text><text x="72" y="484" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#ff7b72">-&gt;</tspan><tspan fill="#d2a8ff">availableFor</tspan><tspan fill="#e6edf3">(</tspan><tspan fill="#a5d6ff">'contracts'</tspan><tspan fill="#e6edf3">);</tspan><tspan class="cur" fill="#e6edf3">▋</tspan></text></g>
+<path d="M1 518H719V557a20 20 0 0 1-20 20H21a20 20 0 0 1-20-20z" fill="#161b22"/>
+<line x1="1" y1="518" x2="719" y2="518" stroke="#30363d" stroke-width="2"/>
+<circle cx="38" cy="548" r="8" fill="#3fb950"/>
+<text x="58" y="556" class="ui" fill="#e6edf3">Available for senior contracts</text>
+</svg>
