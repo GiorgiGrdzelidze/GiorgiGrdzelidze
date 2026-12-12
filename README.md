@@ -6,11 +6,7 @@ Senior Laravel engineer in Tbilisi, Georgia, with 12+ years of Laravel. I build 
 
 ## Open-source SDKs
 
-MIT-licensed and built for Laravel 12 and 13. Install any of them with:
-
-```bash
-composer require giorgigrdzelidze/<package>
-```
+Every package is MIT-licensed, tested in CI and built for Laravel 12 and 13.
 
 ### Banking
 
