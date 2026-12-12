@@ -13,7 +13,7 @@ Every package is MIT-licensed, tested in CI and built for Laravel 12 and 13.
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-bog-sdk"><b>laravel-bog-sdk</b></a><br>
 Bank of Georgia: Business Online, Payments, iPay, Installment, Billing, BOG-ID and Open Banking.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-bog-sdk"><img alt="version" src="https://img.shields.io/packagist/v/giorgigrdzelidze/laravel-bog-sdk?style=flat-square&labelColor=21262d&logo=packagist&logoColor=white&label=&color=734dbf"></a>
@@ -27,7 +27,7 @@ Bank of Georgia: Business Online, Payments, iPay, Installment, Billing, BOG-ID a
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-tbc-sdk"><b>laravel-tbc-sdk</b></a><br>
 TBC Bank Business Integration Services: account movements, statements, balances and transfers.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-tbc-sdk"><img alt="new" src="https://img.shields.io/badge/new-29843c?style=flat-square"></a>
@@ -42,7 +42,7 @@ TBC Bank Business Integration Services: account movements, statements, balances 
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-rsge"><b>laravel-rsge</b></a><br>
 Revenue Service of Georgia (rs.ge): cash register Z-reports, taxpayer info and electronic waybills.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-rsge"><img alt="version" src="https://img.shields.io/packagist/v/giorgigrdzelidze/laravel-rsge?style=flat-square&labelColor=21262d&logo=packagist&logoColor=white&label=&color=734dbf"></a>
@@ -56,7 +56,7 @@ Revenue Service of Georgia (rs.ge): cash register Z-reports, taxpayer info and e
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-fina-sdk"><b>laravel-fina-sdk</b></a><br>
 FINA Web API v10.0: authentication, operations and reporting, with typed DTOs and validation.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-fina-sdk"><img alt="version" src="https://img.shields.io/packagist/v/giorgigrdzelidze/laravel-fina-sdk?style=flat-square&labelColor=21262d&logo=packagist&logoColor=white&label=&color=734dbf"></a>
@@ -72,7 +72,7 @@ FINA Web API v10.0: authentication, operations and reporting, with typed DTOs an
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-shopify-sdk"><b>laravel-shopify-sdk</b></a><br>
 Shopify Admin API: OAuth, webhooks, GraphQL and REST, data mirroring, multi-store and Filament.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-shopify-sdk"><img alt="version" src="https://img.shields.io/packagist/v/giorgigrdzelidze/laravel-shopify-sdk?style=flat-square&labelColor=21262d&logo=packagist&logoColor=white&label=&color=734dbf"></a>
@@ -86,7 +86,7 @@ Shopify Admin API: OAuth, webhooks, GraphQL and REST, data mirroring, multi-stor
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-glovo-sdk"><b>laravel-glovo-sdk</b></a><br>
 Glovo Partner API: catalog prices and stock, orders, promotions, outlet status and webhooks.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-glovo-sdk"><img alt="new" src="https://img.shields.io/badge/new-29843c?style=flat-square"></a>
@@ -101,7 +101,7 @@ Glovo Partner API: catalog prices and stock, orders, promotions, outlet status a
 <table>
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="100%" height="1" align="left" alt="">
+<img src="https://raw.githubusercontent.com/GiorgiGrdzelidze/GiorgiGrdzelidze/main/assets/spacer.svg" width="90%" height="1" align="left" alt="">
 <a href="https://github.com/GiorgiGrdzelidze/laravel-stringer"><b>laravel-stringer</b></a><br>
 Telegram-driven LLM blog drafter: per-locale drafts, cover images, a Filament admin and SEO fields.<br><br>
 <a href="https://packagist.org/packages/giorgigrdzelidze/laravel-stringer"><img alt="version" src="https://img.shields.io/packagist/v/giorgigrdzelidze/laravel-stringer?style=flat-square&labelColor=21262d&logo=packagist&logoColor=white&label=&color=734dbf"></a>
